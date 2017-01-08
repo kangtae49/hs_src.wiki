@@ -1,22 +1,18 @@
+
+
 Applicative
 
 정의
 
 ```
 class Functor f => Applicative f where
-    -- | Lift a value.
     pure :: a -> f a
 
-    -- | Sequential application.
     (<*>) :: f (a -> b) -> f a -> f b
 
-    -- | Sequence actions, discarding the value of the first argument.
     (*>) :: f a -> f b -> f b
     a1 *> a2 = (id <$ a1) <*> a2
-    -- This is essentially the same as liftA2 (const id), but if the
-    -- Functor instance has an optimized (<$), we want to use that instead.
 
-    -- | Sequence actions, discarding the value of the second argument.
     (<*) :: f a -> f b -> f a
     (<*) = liftA2 const
 ```
@@ -68,5 +64,15 @@ Just 10
 Just 5
 ```
 
+Monad
+```
+class Applicative m => Monad m where
+    (>>=)       :: forall a b. m a -> (a -> m b) -> m b
+    (>>)        :: forall a b. m a -> m b -> m b
+    m >> k = m >>= \_ -> k
+    return      :: a -> m a
+    return      = pure
 
-
+    fail        :: String -> m a
+    fail s      = errorWithoutStackTrace s
+```
