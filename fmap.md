@@ -1,3 +1,5 @@
+* fmap 은 type 마다 다르게 정의 되어 있다.(Functor 로 정의 되어 있음)
+
 # Example
 ```
 -- list
