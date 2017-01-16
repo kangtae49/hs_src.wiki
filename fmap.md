@@ -2,6 +2,11 @@
 * Functor 가 구현된 type은 fmap 이 정의 되어 있다.
 * list 의 fmap 은 map 과 동일 하다.
 
+* [Functor []](http://hackage.haskell.org/package/base-4.9.1.0/docs/src/GHC.Base.html#line-734)
+* [Functor Maybe](http://hackage.haskell.org/package/base-4.9.1.0/docs/src/GHC.Base.html#line-652)
+* [Functor (,) a](http://hackage.haskell.org/package/base-4.9.1.0/docs/src/GHC.Base.html#line-648)
+
+
 # Example
 ```
 -- list
