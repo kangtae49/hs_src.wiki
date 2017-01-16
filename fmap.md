@@ -1,4 +1,6 @@
 * fmap 은 type 마다 다르게 정의 되어 있다.(Functor 로 정의 되어 있음)
+* Functor 가 구현된 type은 fmap 이 정의 되어 있다.
+* list 의 fmap 은 map 과 동일 하다.
 
 # Example
 ```
