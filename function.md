@@ -11,3 +11,4 @@ add :: Int -> Int
 add x y = x+y
 ```
 
+* function 도 모나드다.
